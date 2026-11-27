@@ -33,8 +33,6 @@ Four manuscripts, each written up in full under [Projects](/projects/).
 3. A. Salkimbayev. **A Lorentzian Law for the Enstrophy Bursts of Reconnecting Vortex Tubes.** Under review, *Physics of Fluids*. Produced with substantial AI assistance, as the paper declares. [Preprint](/preprints/POF_entry.pdf)
 4. A. Salkimbayev. **Leray–Hopf Weak Solutions of the 2D Navier–Stokes Equations on the Torus: An Expository Construction.** Expository article — no originality claimed; written at the level of a first graduate course. [Preprint](/preprints/ex_article.pdf)
 
-**Further preprints.** Three programs of preprints, twenty papers in all, September–October 2026: [The Euler–Arnold Program](/projects/project-four/), [Transport and the Supercriticality Gap in 3D Navier–Stokes](/projects/transport-gap/), and [Strained Vortex Tubes and the Covering of Collapse in 3D Navier–Stokes](/projects/strained-vortex-tubes/). Produced with substantial AI assistance under my direction; none resolves the regularity problem; not yet independently reviewed.
-
 ## Skills
 
 - **Programming:** Python, C
