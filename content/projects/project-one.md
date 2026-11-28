@@ -32,9 +32,10 @@ Existing literature was used to design the LTV-MPC teacher; the distillation, th
 
 ## Links
 
-- [Accepted manuscript](/preprints/JPC_entry.pdf)
+- [Published article](https://doi.org/10.1016/j.jprocont.2026.103900) — *Journal of Process Control* 169 (2027) 103900
+- [Accepted manuscript](/preprints/JPC_entry.pdf) (CC BY-NC-ND 4.0)
 - [Code and data](https://github.com/cl0sure6/QuadTank_KAN_and_LTV-MPC) (Apache 2.0; running the numbered stage scripts in order regenerates every number, figure and table in the paper)
 
 ## Remark
 
-This work was originally submitted to IEEE ICCA 2026 and, upon feedback, re-routed to Engineering Applications of Artificial Intelligence. It was subsequently rewritten substantially — the scope narrowed from an embedded-deployment claim to a certification study — and the present version was accepted for publication in the Journal of Process Control after a major and then a minor revision. It is in press; the manuscript linked above is the accepted version.
+This work was originally submitted to IEEE ICCA 2026 and, upon feedback, re-routed to Engineering Applications of Artificial Intelligence. It was subsequently rewritten substantially — the scope narrowed from an embedded-deployment claim to a certification study — and the present version was published in the Journal of Process Control (vol. 169, 2027, article 103900) after a major and then a minor revision. The manuscript linked above is the accepted version, shared under a CC BY-NC-ND 4.0 license; the published article is at its DOI.
