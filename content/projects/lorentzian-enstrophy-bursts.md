@@ -40,4 +40,4 @@ Each test was registered — hypothesis, statistic and pass rule frozen in a dat
 
 ## Remark
 
-Submitted to Physics of Fluids, where it is under review. The study is numerical and stops where its data stop: the hyperbolic recession was tested at one Reynolds number, the finest local scale is marginal at Re_Γ ≥ 4500, and a run near Re_Γ = 2 × 10⁴ is named as the test the law has not yet faced. It makes no claim about the regularity of the Navier–Stokes equations.
+An unpublished preprint, not currently under review at a journal. The study is numerical and stops where its data stop: the hyperbolic recession was tested at one Reynolds number, the finest local scale is marginal at Re_Γ ≥ 4500, and a run near Re_Γ = 2 × 10⁴ is named as the test the law has not yet faced. It makes no claim about the regularity of the Navier–Stokes equations.
