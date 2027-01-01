@@ -8,7 +8,7 @@ draft = false
 # featured_image = 'images/project-one.jpg'   # optional: put the image in /static/images/
 +++
 
-*The paper was substantially revised after peer review, and the revised version was submitted in January 2027. The claims on this page follow its abstract; the detailed figures are from the version of August 2026. The manuscript is available on request.*
+*The paper was substantially revised after peer review, and the revised version was submitted in January 2027. The claims and figures on this page follow the revised version. The manuscript is available on request.*
 
 ## Overview
 
@@ -20,11 +20,11 @@ Over a 50-seed Monte-Carlo on a high-fidelity quadruple-tank benchmark under adv
 
 ## My role
 
-The project was designed and architected by me from start to finish.  
+The architecture is my design, developed with Dr. Khawaja S. Haider. The paper's acknowledgement states how a generative AI system (Claude, Anthropic) was used: for language editing and the Python scripts of the Monte-Carlo campaign and figures in the original manuscript, and more extensively in the revision, to draft and check the stability analysis, write and run additional studies, search the literature and draft revised text. We reviewed the results and take responsibility for the work.
 
 ## Approach
 
-Existing literature was used in combination with findings from my first research project. Most of the techniques were implemented and coded by hand in the IDE; the architecture was benchmarked in Python over a 50-seed Monte-Carlo with a shared estimation harness, and the results were saved in corresponding CSV files for further parsing and presentation.
+Existing literature was used in combination with findings from my first research project. The architecture was benchmarked in Python over a 50-seed Monte-Carlo with a shared estimation harness, and the results were saved in corresponding CSV files for further parsing and presentation.
 
 ## Results
 
