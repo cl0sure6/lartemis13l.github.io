@@ -3,9 +3,12 @@ title = 'Robust Adaptive Kolmogorov–Arnold Neural Control'
 date = 2026-07-15
 summary = 'Designed a Lipschitz-continuous adaptive control architecture (LCA-RLS-KAN) whose Lyapunov certificate carries no persistent-excitation requirement — and verified that the benchmark is an unexcited regime, its feature Gram holding numerical rank seven of ten. Over a 50-seed Monte-Carlo under adversarial parameter drift the controller improves on Linear Time-Varying Model Predictive Control in aggregate tracking at roughly half the per-step cost, on a branch-free evaluation with an a priori worst-case bound, while conceding a 1.6-3.6x actuator total-variation advantage to the optimizer.'
 tags = ['research', 'topic']
+aliases = ['/preprints/main.pdf']   # old preprint link; keep it from breaking
 draft = false
 # featured_image = 'images/project-one.jpg'   # optional: put the image in /static/images/
 +++
+
+*This page describes the version first submitted in August 2026. The paper was substantially revised after peer review, and several claims changed; the revised version was submitted in January 2027. The manuscript is available on request.*
 
 ## Overview
 
@@ -31,10 +34,6 @@ Complementing the Monte-Carlo campaign, a single-realization stress test injects
 - [Adversarial testing against LTV-MPC, Tank 3](/images/Fig2_Disturbance_RejectionTank3.pdf)
 - [Adversarial testing against LTV-MPC, Tank 4](/images/Fig3_Disturbance_RejectionTank4.pdf)
 
-## Links
-
-- [Report / preprint](/preprints/main.pdf)
-
 ## Remark
 
-This work was originally submitted to Automatica (July 2026). It was subsequently revised and retargeted — the certificate is now stated free of any persistent-excitation requirement, and the benchmark is verified to be an unexcited regime — and the present version received a major-revision decision at the International Journal of Adaptive Control and Signal Processing.
+This work was originally submitted to Automatica (July 2026). It was subsequently revised and retargeted — the certificate is now stated free of any persistent-excitation requirement, and the benchmark is verified to be an unexcited regime — and that version received a major-revision decision at the International Journal of Adaptive Control and Signal Processing. The revised version was submitted there in January 2027.

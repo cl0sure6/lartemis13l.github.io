@@ -29,7 +29,7 @@ description = 'Curriculum vitae'
 Four manuscripts, each written up in full under [Projects](/projects/).
 
 1. A. Salkimbayev. **Structural Guarantees in the Approximation of Model Predictive Control Laws: A Shape-Constrained Polynomial Read-Out.** *Journal of Process Control* 169 (2027) 103900. [doi:10.1016/j.jprocont.2026.103900](https://doi.org/10.1016/j.jprocont.2026.103900) · [Accepted manuscript](/preprints/JPC_entry.pdf)
-2. A. Salkimbayev, K. S. Haider. **Robust Adaptive Kolmogorov–Arnold Neural Control.** Revised version submitted, *International Journal of Adaptive Control and Signal Processing*. [Preprint](/preprints/main.pdf)
+2. A. Salkimbayev, K. S. Haider. **Robust Adaptive Kolmogorov–Arnold Neural Control.** Revised version submitted, *International Journal of Adaptive Control and Signal Processing*. [Project page](/projects/project-two/)
 3. A. Salkimbayev. **Linear Stability of Asymmetric Burgers Vortices at Large Circulation Beyond the Half-Strain Threshold.** Submitted, *Journal of Mathematical Fluid Mechanics*. Produced with substantial AI assistance, as the paper declares. [Preprint of a preliminary version](https://doi.org/10.5281/zenodo.23448800)
 4. A. Salkimbayev. **Leray–Hopf Weak Solutions of the 2D Navier–Stokes Equations on the Torus: An Expository Construction.** Expository article — no originality claimed; written at the level of a first graduate course. [Preprint](/preprints/ex_article.pdf)
 
